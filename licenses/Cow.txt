@@ -1,0 +1,5 @@
+"Cow" (https://sketchfab.com/3d-models/99d333e3b4e4470a8d7d38436489c001)
+by Josue Boisvert (https://sketchfab.com/JosueBoisvert)
+Textures updated by Thunder (https://sketchfab.com/thunderpwn)
+Licensed under Creative Commons Attribution 4.0 (https://creativecommons.org/licenses/by/4.0/)
+Changes: smoothed, recoloured, horns added to some cows, rigged and animated.
